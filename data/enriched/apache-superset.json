@@ -1,0 +1,8 @@
+{
+  "summary": "Apache Superset is a data exploration platform designed for visualization and business intelligence tasks. It allows users to connect to various databases, query data, and build interactive dashboards. The application is built using Python and distributed via containerised images.",
+  "goodFor": "It suits technical teams that need a self-hosted business intelligence interface to query and visualise data stored in relational databases or data warehouses.",
+  "watchOut": "Operating a large-scale data exploration tool can involve significant resource overhead and complex permission management across multiple data sources.",
+  "deployNotes": "Containerised deployments typically require persistent storage configurations and connection strings to external metadata and data warehouse databases, alongside a reverse proxy for TLS termination.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-04"
+}
