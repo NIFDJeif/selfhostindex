@@ -1,0 +1,8 @@
+{
+  "summary": "SlopTotal is a self-hosted tool designed to detect machine-generated writing by aggregating results from twenty-three distinct open models. Rather than relying on a single heuristic, it executes multiple engines locally and displays individual scores from each system. It is packaged via Docker and implemented in Python for local deployment.",
+  "goodFor": "This is suitable if you want to analyse text samples for artificial generation locally without sending data to third-party APIs.",
+  "watchOut": "Running twenty-three separate detection engines locally will likely require significant hardware resources and computational overhead. Additionally, the lack of tagged releases or recent commit history suggests early-stage maturity with potential stability or maintenance risks.",
+  "deployNotes": "As a Python and Docker application, you will typically need to configure persistent volumes for data storage and place the container behind a standard reverse proxy if you require TLS termination.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-05"
+}

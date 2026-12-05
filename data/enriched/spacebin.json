@@ -1,0 +1,8 @@
+{
+  "summary": "Spacebin is a self-hosted pastebin application written in Go. It provides a lightweight interface for sharing text snippets, supporting features such as password encryption and syntax highlighting without requiring client-side JavaScript.",
+  "goodFor": "It suits administrators seeking a self-hosted text-sharing service with minimal client-side resource overhead and optional user management.",
+  "watchOut": "The repository currently has no tagged releases and zero recorded stars or recent commits, indicating an early stage of development or a lack of community traction.",
+  "deployNotes": "As a Go application packaged for Docker, it typically requires a persistent volume for storing text data and a standard reverse proxy to handle TLS termination.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-05"
+}
