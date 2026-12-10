@@ -1,0 +1,8 @@
+{
+  "summary": "ghstats is a self-hosted analytics tool designed to capture and retain GitHub repository traffic data beyond the standard fourteen-day platform limit. It records metrics such as stars, page views, and clone counts, allowing you to generate visual cards and badges for your projects. The application is distributed as a Docker container.",
+  "goodFor": "Maintainers who want long-term historical tracking of their GitHub repository traffic without relying on external third-party analytics services.",
+  "watchOut": "The project currently has no tagged releases and zero recorded recent commits, indicating that it may be an unmaintained or very early-stage utility.",
+  "deployNotes": "Because it runs via Docker, you will typically need to configure persistent volumes to ensure your historical analytics data survives container restarts, along with a reverse proxy if you require external HTTPS access.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-10"
+}
