@@ -1,0 +1,8 @@
+{
+  "summary": "AI-Git-Bot provides artificial intelligence automation for code repositories, handling tasks such as pull request reviews, test creation, issue refinement, and documentation synchronization across platforms like GitHub, GitLab, and Gitea. Written in Java, it integrates into existing developer workflows to assist with routine maintenance and development processes.",
+  "goodFor": "Development teams using self-hosted Git services who want to experiment with automated code reviews and AI-driven issue management.",
+  "watchOut": "The repository currently has no tagged releases and zero stars, indicating an early-stage or experimental project with unknown stability and minimal community support.",
+  "deployNotes": "As a Docker-based Java application, deployment typically requires configuring environment variables for your Git provider API keys and ensuring sufficient memory allocation for the Java Virtual Machine.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-13"
+}

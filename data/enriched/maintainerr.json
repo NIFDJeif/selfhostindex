@@ -1,0 +1,8 @@
+{
+  "summary": "Maintainerr is a rule-based library maintenance tool designed to automate media cleanup for platforms like Plex, Jellyfin, and Emby. It helps you keep your media storage organised by applying automated criteria to delete or manage content. Because detailed feature documentation is minimal, expect to handle standard rule configuration and media server API connections yourself.",
+  "goodFor": "Self-hosters running large Plex, Jellyfin, or Emby setups who need a systematic, automated way to purge unwanted media and save disk space.",
+  "watchOut": "The project lacks a tagged release history and shows no recent commit activity, which indicates potential abandonment or very slow development. You may encounter unresolved bugs or lack community support when configuring complex rules.",
+  "deployNotes": "You can deploy it using Docker or Kubernetes, which typically requires mounting persistent storage volumes for configuration data and ensuring reliable network access to your media server APIs.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-13"
+}

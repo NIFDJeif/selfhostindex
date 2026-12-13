@@ -1,0 +1,8 @@
+{
+  "summary": "MyGround is a command-line self-hosting platform designed to install and manage applications on local hardware. It handles Docker orchestration, automated networking via Tailscale or Cloudflare, encrypted backups, and GPU passthrough from a single interface. Written in Rust and distributed as a deb package, it automates the setup of self-hosted services.",
+  "goodFor": "This tool is a good fit if you want to orchestrate Docker containers, networking, and backups on a dedicated machine using a single command-line interface.",
+  "watchOut": "The repository currently has no tagged releases and zero recorded recent commits, indicating an early-stage project that may lack documentation or stability.",
+  "deployNotes": "As a deb package written in Rust, installation typically requires a Debian-based host system with appropriate permissions to manage system services and Docker sockets.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-13"
+}
