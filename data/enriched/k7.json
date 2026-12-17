@@ -1,0 +1,8 @@
+{
+  "summary": "K7 is a self-hosted media server designed to organise and stream movies, television series, and music. It distinguishes itself by supporting server-to-server federation, optional social features like reviews and watchlists, and integration with PostgreSQL and OpenID Connect for authentication.",
+  "goodFor": "Self-hosters who want a decentralised approach to media streaming and require native OIDC integration for identity management.",
+  "watchOut": "It faces competition from much more mature media server alternatives, meaning documentation and community support may be less extensive.",
+  "deployNotes": "As a containerised C# application, it typically requires persistent volumes for media storage and configuration data, alongside a reverse proxy to handle TLS termination.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-17"
+}
