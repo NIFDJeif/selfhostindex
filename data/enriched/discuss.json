@@ -1,0 +1,8 @@
+{
+  "summary": "Discuss is a self-hosted commenting system backed by SQLite. It provides a moderation dashboard, spam controls, and a customizable widget for embedding discussions on static sites or blogs.",
+  "goodFor": "It suits developers looking for a lightweight, self-hosted alternative to third-party comment platforms like Disqus or giscus.",
+  "watchOut": "The repository currently has no recorded releases or recent commit activity, suggesting early or unproven development maturity.",
+  "deployNotes": "Since it runs on Node.js and uses SQLite, you will typically need to configure a persistent volume for the database file and place it behind a reverse proxy to handle TLS.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-19"
+}
