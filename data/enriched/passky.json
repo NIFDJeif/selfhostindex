@@ -1,0 +1,8 @@
+{
+  "summary": "Passky is a self-hosted password manager that provides encrypted storage for credentials and sensitive data. It includes support for passkeys, form autofill, vault sharing, and native client applications across desktop, mobile, and browser environments.",
+  "goodFor": "It suits individuals or small teams looking for a dedicated, self-hosted vault to store and share credentials outside of commercial cloud ecosystems.",
+  "watchOut": "The project has a relatively small community footprint and modest repository activity, meaning you may encounter bugs or slower patch cycles for security issues compared to mainstream alternatives.",
+  "deployNotes": "Because it runs via Docker, you will typically need to configure persistent volumes for your data and place the container behind a reverse proxy to handle TLS termination securely.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-20"
+}
