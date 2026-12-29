@@ -1,0 +1,8 @@
+{
+  "summary": "Znuny is a web-based ticketing system designed to help teams manage customer service requests, help desk enquiries, and IT service management tasks. Operating as a fork of OTRS, it provides a structured platform for tracking and responding to incoming support issues. The codebase is written in Perl and distributed under the GPL-3.0 licence.",
+  "goodFor": "It is a suitable option if you are migrating away from OTRS or need an open-source help desk solution that aligns with the GPL-3.0 licence. It fits organisations that prefer self-hosted ticketing workflows managed via standard web interfaces.",
+  "watchOut": "You should note that the project exhibits a slowing maintenance trajectory and a moderate repository footprint, which may impact long-term responsiveness to bugs. It also overlaps heavily with more widely adopted alternative help desk platforms.",
+  "deployNotes": "As a Perl-based web application, you will typically need to configure a relational database, a web server, and a suitable application gateway or reverse proxy to handle TLS termination. Persistent storage must be allocated for both the database and uploaded attachments.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29"
+}

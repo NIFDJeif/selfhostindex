@@ -1,0 +1,8 @@
+{
+  "summary": "Cinny is a web-based chat client designed to connect to the Matrix communication network. It provides a streamlined interface focused on user security and straightforward messaging without excessive visual clutter. As part of the custom communication systems category, it functions as an alternative frontend for decentralised chat infrastructure.",
+  "goodFor": "It suits users who want a clean, minimalist interface for their Matrix communications rather than feature-heavy alternatives like Element. It works well for self-hosters looking for a lightweight web chat portal.",
+  "watchOut": "The project operates under the AGPL-3.0 licence, which has strict copyleft implications if you modify and distribute the code. It also represents a niche frontend choice, meaning community plugins and extended customisation options may be more limited than with dominant clients.",
+  "deployNotes": "You can typically run this application using Docker behind a standard reverse proxy to handle TLS termination. Since it is primarily a static client interface, it usually relies on an existing Matrix homeserver rather than managing its own database or persistent storage backend.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29"
+}
