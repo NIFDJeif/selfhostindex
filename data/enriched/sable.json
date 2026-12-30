@@ -1,0 +1,8 @@
+{
+  "summary": "Sable is a Matrix client written in Rust that provides end-to-end encryption, support for spaces and threads, and multiple account management. It also aims to handle voice and video calls within the Matrix ecosystem. As a desktop or web client alternative, it connects to your existing Matrix homeserver.",
+  "goodFor": "This is suitable for Matrix users who want to test an alternative client implemented in Rust and who need features like multi-account support and encryption.",
+  "watchOut": "The project currently has no tagged releases and zero recorded recent commits, indicating that it may be in an early or abandoned state with potential stability risks.",
+  "deployNotes": "Since it is packaged as a Docker image or deb file, you will typically need to run it behind a reverse proxy to handle TLS termination if accessed via a web interface.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-30"
+}
